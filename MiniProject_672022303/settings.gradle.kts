@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "MiniProjectPM_672022302"
+rootProject.name = "MiniProject_672022303"
 include(":app")
  
