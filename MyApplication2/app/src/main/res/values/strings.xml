@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="hint_username">Masukkan Username</string>
+    <string name="hint_password">Masukkan Password</string>
+    <string name="hint_confirm">Ulangi Password</string>
+    <string name="hint_fullname">Masukkan Nama Lengkap</string>
+    <string name="btn_daftar">Daftar</string>
+</resources>
