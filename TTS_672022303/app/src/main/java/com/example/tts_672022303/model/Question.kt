@@ -1,4 +1,7 @@
 package com.example.tts_672022303.model
 
-class Question {
-}
+data class Question(
+    val question: String,
+    val options: List<String>,
+    val correctAnswer: String
+)
